@@ -1,6 +1,6 @@
 # Rock-Paper-Scissors with an Adaptive AI
 
-A game Rock-Paper-Scissors game written in Python for CSC141.
+A game Rock-Paper-Scissors written in Python for CSC141.
 The computer tracks which move the player uses most often and
 counters it.
 
